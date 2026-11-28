@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23993550599",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira Para Auto DRC G1/G2/G3 MUNDO BITA DE 9 À 36kg - Kids Baby Hercules\n💰 de R$ 499,00 por R$ 319,36 (-36%)\n⭐ Nota 4,86 | ❤️ 957 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F829520727%2F23993550599&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 59.6,
+   "criado": 1795905083.3338642,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820l4-mmug80efrjsyaf"
+   }
+  }
+ ],
+ "ultima_loja": "Magalu"
 }
