@@ -23,16 +23,17 @@
    }
   },
   {
-   "id": "amazon:B0FTBBC9MK",
-   "loja": "Amazon",
-   "texto": "🔥 Quadriciclo Elétrico Infantil Marcha Frente/Ré Dino MaxiToys (Rosa)\n💰 por R$ 339,42\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0FTBBC9MK?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796082482.0,
-   "expira": true,
+   "id": "shopee:27238821334",
+   "loja": "Shopee",
+   "texto": "🔥 Shampoo Infantil Baruel Baby Cabelos Cacheados Com 210ml\n💰 de R$ 24,99 por R$ 16,89 (-32%)\n⭐ Nota 4,93 | ❤️ 582 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F560644869%2F27238821334&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 57.4,
+   "criado": 1796084298.2420692,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcl2yvec2wc23e"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
