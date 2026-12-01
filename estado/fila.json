@@ -1,4 +1,50 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "amazon:B0GJZPW6V7",
+   "loja": "Amazon",
+   "texto": "🔥 Escavadeira de Controle Remoto 2 em 1\n💰 por R$ 195,79\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0GJZPW6V7?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796074766.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B0HF9MN15Q",
+   "loja": "Amazon",
+   "texto": "🔥 Mordedor Interativo Bebê Musical Maxi Baby\n💰 por R$ 25,40\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0HF9MN15Q?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796080860.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B0FTBBC9MK",
+   "loja": "Amazon",
+   "texto": "🔥 Quadriciclo Elétrico Infantil Marcha Frente/Ré Dino MaxiToys (Rosa)\n💰 por R$ 339,42\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0FTBBC9MK?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796082482.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:44952162908",
+   "loja": "Shopee",
+   "texto": "🔥 Kit 2, 6 ou 10 Peças de Roupa Conjunto Bebê Menino Masculino Minimalista…\n💰 de R$ 39,87 por R$ 29,88 (-25%)\n⭐ Nota 4,87 | ❤️ 8,2 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341167297%2F44952162908&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.0,
+   "criado": 1796083705.725851,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi37uorpjnr6e8"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
