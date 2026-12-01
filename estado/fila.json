@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58210284669",
+   "loja": "Shopee",
+   "texto": "🔥 Jogo de Quarto para Bebê Completo Moderno de 3 Portas Classic New Rosa Fosco…\n💰 de R$ 4.360,20 por R$ 2.742,73 (-37%)\n⭐ Nota 5 | ❤️ 54 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F880982138%2F58210284669&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 60.3,
+   "criado": 1796165213.201724,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-820nq-mnyigwp6pmgx1e"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
