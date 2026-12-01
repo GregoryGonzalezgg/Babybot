@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:22097180381",
+   "loja": "Shopee",
+   "texto": "🔥 Carrinho De Bebê Passeio Vira Berço Fechamento Uma Mão Compacto 15kg NIVI Maxi…\n💰 de R$ 799,90 por R$ 549,99 (-31%)\n⭐ Nota 4,93 | ❤️ 12 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340054154%2F22097180381&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 56.7,
+   "criado": 1796151598.6838903,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lg-mls87813r0uf3c"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
