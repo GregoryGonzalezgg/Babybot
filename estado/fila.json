@@ -1,17 +1,16 @@
 {
  "itens": [
   {
-   "id": "shopee:40164213874",
-   "loja": "Shopee",
-   "texto": "🔥 Ábaco Brinquedo Educativo Montessori Infantil Plástico Tabuleiro Cubo Didático…\n💰 de R$ 26,90 por R$ 16,90 (-37%)\n⭐ Nota 5 | ❤️ 41 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F40164213874&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 60.3,
-   "criado": 1796312307.93882,
-   "expira": false,
+   "id": "amazon:B08KBYHKDS",
+   "loja": "Amazon",
+   "texto": "🔥 NUK Copo Mini Magic Cup 360º Com Alça Evolution 160Ml\n💰 por R$ 29,00\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08KBYHKDS?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796312468.0,
+   "expira": true,
    "foto": {
-    "tipo": "url",
-    "url": "https://cf.shopee.com.br/file/br-11134207-820m5-msyly96kstfq9c"
+    "tipo": "previa"
    }
   }
  ],
- "ultima_loja": "Amazon"
+ "ultima_loja": "Shopee"
 }
