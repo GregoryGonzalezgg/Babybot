@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23892368863",
+   "loja": "Shopee",
+   "texto": "🔥 Porta Fraldas Lenço Umedecido Pomada Portátil Para Bebê Menina Menino…\n💰 de R$ 39,90 por R$ 22,17 (-44%)\n⭐ Nota 4,88\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410655223%2F23892368863&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 55.0,
+   "criado": 1796310208.8762002,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lc-mw09fr2txslcdd"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
