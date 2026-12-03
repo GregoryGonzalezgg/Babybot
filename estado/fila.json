@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B08GZPRLZ3",
-   "loja": "Amazon",
-   "texto": "🔥 Fralda Pants Huggies Proteção Acolchoada Tamanho XXG 48 unidades\n💰 por R$ 70,66\nℹ️ Preço com condição (recorrência, parcelas ou quantidade): confira na página\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08GZPRLZ3?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 28.6,
-   "criado": 1796322457.0,
-   "expira": true,
+   "id": "shopee:58216963435",
+   "loja": "Shopee",
+   "texto": "🔥 Macacão Salopete Bebê Recém Nascido Unissex Tricot Elegante Confortável Menina…\n💰 de R$ 69,90 por R$ 32,99 (-53%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1923070937%2F58216963435&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 69.7,
+   "criado": 1796323188.9713297,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820la-mscnf0koirk760"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
