@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:20498030858",
+   "loja": "Shopee",
+   "texto": "🔥 Kit 1, 2 ou 4 Vestido Bebê Menina Verão Estampados 100% Algodão com Mangas…\n💰 de R$ 38,00 por R$ 19,90 (-48%)\n⭐ Nota 4,84 | ❤️ 1,6 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341167297%2F20498030858&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 66.6,
+   "criado": 1796419513.4208455,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ikqzlc0h0w54"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
