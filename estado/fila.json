@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0F56P3D4H",
-   "loja": "Amazon",
-   "texto": "🔥 Kit Bebê Natureza Shampoo 230ml + Condicionador 100ml + Colônia 30ml\n💰 por R$ 39,80\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0F56P3D4H?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796405029.0,
-   "expira": true,
+   "id": "shopee:51111315118",
+   "loja": "Shopee",
+   "texto": "🔥 Meia Calça Infantil Bebê Fio 20 Menina Confortável Delicada Festa Escola Casual…\n💰 de R$ 34,90 por R$ 23,90 (-32%)\n⭐ Nota 4,96 | ❤️ 56 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340574152%2F51111315118&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 56.9,
+   "criado": 1796414970.5193164,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820mf-mosof4o1b95208"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
