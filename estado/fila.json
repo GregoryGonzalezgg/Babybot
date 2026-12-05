@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:20199775874",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira de Alimentação Portátil Bebê 11kgs Minnie Multikids\n💰 de R$ 399,90 por R$ 109,00 (-73%)\n⭐ Nota 4,99 | ❤️ 722 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F624228750%2F20199775874&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1796497856.0950022,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-7rav0-masod8p4vx0z8a"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
