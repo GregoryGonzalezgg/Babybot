@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0CXDZKZKM",
-   "loja": "Amazon",
-   "texto": "🔥 Mochila com Guia Infanti Tigre\n💰 por R$ 34,20\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0CXDZKZKM?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796761571.0,
-   "expira": true,
+   "id": "shopee:58269952568",
+   "loja": "Shopee",
+   "texto": "🔥 Conjunto Bebê Menino Regata Estampada e Bermuda Guloseima\n💰 de R$ 94,90 por R$ 33,22 (-65%)\n⭐ Nota 4,86 | ❤️ 72 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F337974126%2F58269952568&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1796770002.716916,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134275-820l8-mu0t5vlo4lxdbc"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
