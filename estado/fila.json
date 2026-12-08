@@ -34,16 +34,17 @@
    }
   },
   {
-   "id": "amazon:6587817475",
-   "loja": "Amazon",
-   "texto": "🔥 Livro Mundo Animal - Animais Brasileiros\n💰 por R$ 11,11\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6587817475?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796762186.0,
-   "expira": true,
+   "id": "shopee:58212679119",
+   "loja": "Shopee",
+   "texto": "🔥 Colchão Physical Resistente Solteiro (12x88x188) - Ortobom\n💰 de R$ 599,90 por R$ 299,90 (-50%)\n⭐ Nota 5 | ❤️ 60 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1338401408%2F58212679119&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 68.0,
+   "criado": 1796768802.7023227,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-824hi-mpkwzqkutgqo3f"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
