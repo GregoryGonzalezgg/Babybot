@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:46659579246",
+   "loja": "Shopee",
+   "texto": "🔥 Kiddiezoom 5 Peças Moda Recém-Nascido Desenho Animado Manga Curta Bebê Menino…\n💰 de R$ 174,00 por R$ 87,00 (-50%)\n⭐ Nota 4,98\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1795040634%2F46659579246&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 68.0,
+   "criado": 1796689534.0736566,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134201-820li-mqyfk3n5b5z8da"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
