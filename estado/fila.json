@@ -1,17 +1,6 @@
 {
  "itens": [
   {
-   "id": "amazon:6561261801",
-   "loja": "Amazon",
-   "texto": "🔥 Box - Turma da Mônica Coleção Minha Primeira Biblioteca\n💰 por R$ 33,46\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561261801?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796758451.0,
-   "expira": true,
-   "foto": {
-    "tipo": "previa"
-   }
-  },
-  {
    "id": "amazon:B0CXDZKZKM",
    "loja": "Amazon",
    "texto": "🔥 Mochila com Guia Infanti Tigre\n💰 por R$ 34,20\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0CXDZKZKM?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
@@ -23,16 +12,17 @@
    }
   },
   {
-   "id": "amazon:B08JXKZKX4",
-   "loja": "Amazon",
-   "texto": "🔥 Kit 3 Potinhos Gumy Buba\n💰 por R$ 25,90\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08JXKZKX4?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796761825.0,
-   "expira": true,
+   "id": "shopee:58216124952",
+   "loja": "Shopee",
+   "texto": "🔥 Brinquedo Interativo Bebê Aperta Pula Educativo Sensorial Pop Up…\n💰 de R$ 78,90 por R$ 49,90 (-37%)\n⭐ Nota 4,98 | ❤️ 1,1 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F624228750%2F58216124952&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 60.1,
+   "criado": 1796769402.8860917,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-8258e-mru5t4798xdx84"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
