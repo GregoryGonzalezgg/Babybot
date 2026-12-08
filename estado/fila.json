@@ -1,4 +1,61 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "amazon:6561261801",
+   "loja": "Amazon",
+   "texto": "🔥 Box - Turma da Mônica Coleção Minha Primeira Biblioteca\n💰 por R$ 33,46\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561261801?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796758451.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B0CXDZKZKM",
+   "loja": "Amazon",
+   "texto": "🔥 Mochila com Guia Infanti Tigre\n💰 por R$ 34,20\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0CXDZKZKM?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796761571.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B08JXKZKX4",
+   "loja": "Amazon",
+   "texto": "🔥 Kit 3 Potinhos Gumy Buba\n💰 por R$ 25,90\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08JXKZKX4?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796761825.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6587817475",
+   "loja": "Amazon",
+   "texto": "🔥 Livro Mundo Animal - Animais Brasileiros\n💰 por R$ 11,11\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6587817475?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1796762186.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:58272242390",
+   "loja": "Shopee",
+   "texto": "🔥 Carrinho de Bebê com Moisés, 3 Modos de Uso, Assento Reversível, Suspensão nas…\n💰 de R$ 1.500,00 por R$ 759,99 (-49%)\n⭐ Nota 5 | ❤️ 79 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721810104%2F58272242390&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 67.6,
+   "criado": 1796768221.1080832,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820ln-mvmlfe8bhcea19"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
