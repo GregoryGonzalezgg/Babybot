@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58269334472",
+   "loja": "Shopee",
+   "texto": "🔥 Andador para bebês com dispositivo anti-tombamento ajustável – 2935\n💰 de R$ 599,99 por R$ 349,99 (-42%)\n⭐ Nota 4,98\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F818350485%2F58269334472&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 63.0,
+   "criado": 1796934645.0823553,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-825b4-mtqljf47oetf3f"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
