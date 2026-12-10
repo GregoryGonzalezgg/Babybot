@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0CQTPH47T",
-   "loja": "Amazon",
-   "texto": "🔥 Kit Inicial Avião Play-Doh Starters\n💰 por R$ 57,59\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0CQTPH47T?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796935267.0,
-   "expira": true,
+   "id": "shopee:18298558906",
+   "loja": "Shopee",
+   "texto": "🔥 Conjunto bebê vestido xadrez ou camisa xadrez 3 peças\n💰 de R$ 79,90 por R$ 59,90 (-25%)\n⭐ Nota 4,93 | ❤️ 4,9 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F432637056%2F18298558906&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.0,
+   "criado": 1796935843.8203785,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m94giy6gyebm3c"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
