@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:46204309403",
+   "loja": "Shopee",
+   "texto": "🔥 Verão Novo Lindo Amor Chiffon Vestido De Menina , Festa De Aniversário Roupas…\n💰 de R$ 82,50 por R$ 48,69 (-41%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349561726%2F46204309403&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 62.6,
+   "criado": 1796932523.9156938,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mj6rlzq7u7euf1"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
