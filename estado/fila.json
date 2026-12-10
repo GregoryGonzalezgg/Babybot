@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0GPRTSM2G",
-   "loja": "Amazon",
-   "texto": "🔥 Conjunto de Massinha de Modelar Play-Doh\n💰 por R$ 26,99\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0GPRTSM2G?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1796932770.0,
-   "expira": true,
+   "id": "shopee:56107053438",
+   "loja": "Shopee",
+   "texto": "🔥 RUN 3 PCS Lenços Femininos Bordados Flores Renda Para Noiva E\n💰 de R$ 31,08 por R$ 18,23 (-41%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F191714656%2F56107053438&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 55.0,
+   "criado": 1796933124.0029423,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/3fb87da174cc7e71f50a412817a3bdd9"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
