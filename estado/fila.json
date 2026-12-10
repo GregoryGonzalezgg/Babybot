@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:21699303770",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira Infantil Madeira Borboletinha Brinquedo Pedagógico Mobiliário…\n💰 de R$ 279,30 por R$ 195,51 (-30%)\n⭐ Nota 4,7 | ❤️ 1,4 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F763724888%2F21699303770&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 56.0,
+   "criado": 1796920733.238806,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lz-mqew566moutd09"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
