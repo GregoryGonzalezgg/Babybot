@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58251762584",
+   "loja": "Shopee",
+   "texto": "🔥 Cama Montessoriana Berço Encanto 100% Espuma Bege Keiko\n💰 de R$ 3.749,99 por R$ 1.825,99 (-51%)\n⭐ Nota 5 | ❤️ 193 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1374188221%2F58251762584&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 68.8,
+   "criado": 1797001058.6463976,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lq-mnfr4e1jkfsx61"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
