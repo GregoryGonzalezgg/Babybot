@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0CH3ZLGZK",
-   "loja": "Amazon",
-   "texto": "🔥 Assento Redutor Infantil Com Escada\n💰 por R$ 55,00\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0CH3ZLGZK?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797003081.0,
-   "expira": true,
+   "id": "shopee:22398430249",
+   "loja": "Shopee",
+   "texto": "🔥 Cercadinho Infantil Para Bebe 1.2mx1,8m Criança Segurança Diversão Colorido…\n💰 de R$ 698,00 por R$ 349,00 (-50%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1025221483%2F22398430249&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 68.0,
+   "criado": 1797003451.1933334,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lc-mmau57rdtame66"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
