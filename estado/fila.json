@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23693855177",
+   "loja": "Shopee",
+   "texto": "🔥 Assento Redutor Infantil com Escada Desfralde Vaso Sanitario Patrulha Canina…\n💰 de R$ 184,90 por R$ 131,99 (-29%)\n⭐ Nota 5 | ❤️ 111 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F791941774%2F23693855177&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 55.2,
+   "criado": 1797018274.2630022,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7to81a1qkw2e2"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
