@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:22798932175",
+   "loja": "Shopee",
+   "texto": "🔥 Sylvanian Families Conjunto Concerto Do Jardim Da Infância - Epoch 5817\n💰 de R$ 269,90 por R$ 194,00 (-28%)\n⭐ Nota 5 | ❤️ 104 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F567914216%2F22798932175&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 54.9,
+   "criado": 1797019794.9600844,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf19cqu3lgxx09"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
