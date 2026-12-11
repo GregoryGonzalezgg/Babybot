@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23494348322",
+   "loja": "Shopee",
+   "texto": "🔥 Aspirador Nasal Recarregável Para Bebês Silicone Ajustável Sucção Elétrica…\n💰 de R$ 60,00 por R$ 38,99 (-35%)\n⭐ Nota 4,86\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1118706150%2F23494348322&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 59.0,
+   "criado": 1797025527.8641698,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820m2-muchxiwc0u0ya0"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
