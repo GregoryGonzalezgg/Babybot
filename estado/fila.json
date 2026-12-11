@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0DMTGP55X",
-   "loja": "Amazon",
-   "texto": "🔥 Spark Plus Trio com Isofix Travel System Safety 1st 0 a 22 kg Grey Frost\n💰 por R$ 1.397,53\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0DMTGP55X?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797019974.0,
-   "expira": true,
+   "id": "shopee:58217857110",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira de Alimentação Infantil para Bebê com Bandeja, Mesa de Plástico…\n💰 de R$ 399,00 por R$ 75,99 (-81%)\n⭐ Nota 5 | ❤️ 104 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721810104%2F58217857110&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1797020393.3554275,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820l5-mvolfbda45qbf4"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
