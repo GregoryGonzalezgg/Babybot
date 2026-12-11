@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:25459706588",
+   "loja": "Shopee",
+   "texto": "🔥 Casacos De Inverno Baby Kids Para Meninos Com Capuz Meninas Roupas Crianças De…\n💰 de R$ 124,98 por R$ 70,44 (-44%)\n⭐ Nota 4,94\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F964967799%2F25459706588&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 64.2,
+   "criado": 1797010713.2364807,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lqrche14ow8lbc"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
