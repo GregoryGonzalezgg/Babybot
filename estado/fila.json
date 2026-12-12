@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:22694293460",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeirinha Carro Infantil Isofix 0 a 36kg Auto Bebê Grupo 0 1 2 3 All Stages…\n💰 de R$ 1.199,00 por R$ 764,91 (-36%)\n⭐ Nota 5 | ❤️ 569 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F624228750%2F22694293460&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 59.7,
+   "criado": 1797099014.2062502,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-7rdy0-md1xdoxacg8s8f"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
