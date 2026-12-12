@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:B0FMS7LQ4D",
-   "loja": "Amazon",
-   "texto": "🔥 Lego Minecraft A Patrulha de Illagers no Deserto (105 Peças)\n💰 por R$ 78,99\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0FMS7LQ4D?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797099230.0,
-   "expira": true,
+   "id": "shopee:58265502850",
+   "loja": "Shopee",
+   "texto": "🔥 Conjunto Bebê Menina Texturizado Frutas Elian Rosa\n💰 de R$ 119,90 por R$ 59,95 (-50%)\n⭐ Nota 5 | ❤️ 32 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1079500559%2F58265502850&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 68.0,
+   "criado": 1797099614.1701212,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-82595-mwhe6tzwcu82e0"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
