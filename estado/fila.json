@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:52018912582",
+   "loja": "Shopee",
+   "texto": "🔥 Travesseiros Body Pillow Infantil Altenburg 30x65cm + Fronha Mundo Kids\n💰 de R$ 120,90 por R$ 63,90 (-47%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F826505160%2F52018912582&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 66.3,
+   "criado": 1797186653.5114176,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lt-mu23gbpe23gj04"
+   }
+  }
+ ],
+ "ultima_loja": "Magalu"
 }
