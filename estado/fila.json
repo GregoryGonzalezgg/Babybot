@@ -1,4 +1,39 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "amazon:B083KMF7PG",
+   "loja": "Amazon",
+   "texto": "🔥 Bicileta Nathor Charm Aro 12\n💰 por R$ 175,89\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B083KMF7PG?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797163530.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B078BMPMB4",
+   "loja": "Amazon",
+   "texto": "🔥 Cadeira de Refeição Portátil Smart Cosco\n💰 por R$ 124,65\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B078BMPMB4?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797165642.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:23093736720",
+   "loja": "Shopee",
+   "texto": "🔥 Cesto Organizador Infantil Dobrável Brinquedos Roupas\n💰 de R$ 33,90 por R$ 19,70 (-42%)\n⭐ Nota 4,87\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F778311024%2F23093736720&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 63.1,
+   "criado": 1797167937.1169474,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lo-mojvhecw5q866c"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
