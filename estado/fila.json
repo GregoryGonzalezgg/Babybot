@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58252015083",
+   "loja": "Shopee",
+   "texto": "🔥 👶🏻🎵Design do Suporte com Gancho para Aparelho de Ruído Branco Infantil Para…\n💰 de R$ 59,00 por R$ 29,90 (-49%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1478184448%2F58252015083&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 67.6,
+   "criado": 1797256617.9793675,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgn2lrpp1vr90f"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
