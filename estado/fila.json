@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:51168383941",
+   "loja": "Shopee",
+   "texto": "🔥 Conjunto Bebê Menina Verão Capivara Blusa e Short Conjuntinho Algodão Manga…\n💰 de R$ 50,00 por R$ 27,90 (-44%)\n⭐ Nota 5 | ❤️ 44 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341167297%2F51168383941&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 64.5,
+   "criado": 1797264156.4149208,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lj-mti6p2gulszk4d"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
