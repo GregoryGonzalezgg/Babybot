@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58207583948",
+   "loja": "Shopee",
+   "texto": "🔥 Kiumo Berço Portátil Bebê Com colchão Multifuncional Moisés Co-Sleeper com…\n💰 de R$ 1.000,00 por R$ 439,99 (-56%)\n⭐ Nota 4,91\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1641556064%2F58207583948&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 71.6,
+   "criado": 1797367795.9873104,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lx-ms3jxwqx4pon0e"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
