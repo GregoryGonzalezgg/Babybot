@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:13844896302",
+   "loja": "Shopee",
+   "texto": "🔥 Boia Perninha Bote Assento para Bebê Golfinho DUTE\n💰 de R$ 40,00 por R$ 21,99 (-45%)\n⭐ Nota 4,82\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F344939301%2F13844896302&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 65.0,
+   "criado": 1797423785.152364,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-milo55adyxoh97"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
