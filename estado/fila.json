@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:18123327723",
+   "loja": "Shopee",
+   "texto": "🔥 Tela Protetora Respirável De 4m Para Berço Americano - Tela Inteira/ 4 Cantos\n💰 de R$ 78,90 por R$ 54,00 (-32%)\n⭐ Nota 4,93\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F347313795%2F18123327723&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 56.9,
+   "criado": 1797426204.617182,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/2671146550b6fcc460a9252bd063054f"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
