@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:49567665885",
+   "loja": "Shopee",
+   "texto": "🔥 Sandalia Ipanema Shine Trendy Baby Menina 27577\n💰 de R$ 59,99 por R$ 39,99 (-33%)\n⭐ Nota 5 | ❤️ 35 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325939221%2F49567665885&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 58.0,
+   "criado": 1797424703.5111341,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820m4-mw0lxgllh05c31"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
