@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:51272368997",
+   "loja": "Shopee",
+   "texto": "🔥 Kit 8 Mini Laços Bebê 4cm Infantil Bico de Pato com Strass Coloridos Presilha…\n💰 de R$ 47,00 por R$ 21,15 (-55%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F387579124%2F51272368997&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 71.0,
+   "criado": 1797533690.594761,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134201-820lj-mw21fy0vq6tcf5"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
