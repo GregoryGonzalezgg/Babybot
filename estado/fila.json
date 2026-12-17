@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:24291101685",
+   "loja": "Shopee",
+   "texto": "🔥 MEDOOSI-Quebra cabeça deslizante Magnéticos Pesca Montessori brinquedo jogos…\n💰 de R$ 358,57 por R$ 110,00 (-69%)\n⭐ Nota 4,93\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1388464789%2F24291101685&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1797534890.6887977,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlby3n3khc7c11"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
