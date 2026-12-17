@@ -1,17 +1,16 @@
 {
  "itens": [
   {
-   "id": "shopee:26865802442",
-   "loja": "Shopee",
-   "texto": "🔥 Kess Escova Dental Infantil Dentinho\n💰 de R$ 29,90 por R$ 14,99 (-50%)\n⭐ Nota 4,94\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378105312%2F26865802442&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 67.9,
-   "criado": 1797538517.4220815,
-   "expira": false,
+   "id": "amazon:B08YBJFZDL",
+   "loja": "Amazon",
+   "texto": "🔥 kit 4 Escova Dental Macia Condor\n💰 por R$ 11,61\nℹ️ Preço com condição (recorrência, parcelas ou quantidade): confira na página\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08YBJFZDL?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797538704.0,
+   "expira": true,
    "foto": {
-    "tipo": "url",
-    "url": "https://cf.shopee.com.br/file/sg-11134201-7reog-m1wzehwix70fbb"
+    "tipo": "previa"
    }
   }
  ],
- "ultima_loja": "Amazon"
+ "ultima_loja": "Shopee"
 }
