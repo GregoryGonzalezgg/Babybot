@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:42870124772",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira De Balanço Musical Galzerano Cadeirinha Descanso Galzerano Bebe C/…\n💰 de R$ 799,98 por R$ 599,99 (-25%)\n⭐ Nota 4,86 | ❤️ 630 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F601021305%2F42870124772&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.0,
+   "criado": 1797614122.3686337,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-meueb04c07whf5"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
