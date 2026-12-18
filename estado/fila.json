@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:58218237795",
+   "loja": "Shopee",
+   "texto": "🔥 Brinquedo Educativo Montessori de Madeira Bebê Martelo Interativo Bate Bate…\n💰 de R$ 169,90 por R$ 78,90 (-54%)\n⭐ Nota 5 | ❤️ 66 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F624228750%2F58218237795&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 70.1,
+   "criado": 1797620183.6901824,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-8257s-mt70rcpp5a890c"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
