@@ -12,16 +12,17 @@
    }
   },
   {
-   "id": "amazon:B0HF9N2B8L",
-   "loja": "Amazon",
-   "texto": "🔥 Motoca Dino Speed com Haste Removível até 25kg\n💰 por R$ 47,40\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B0HF9N2B8L?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797612094.0,
-   "expira": true,
+   "id": "shopee:40573150217",
+   "loja": "Shopee",
+   "texto": "🔥 Sandália Papete Molekinho Infantil Bebé Menino Solado Antiderrapante Fecho Em…\n💰 de R$ 84,99 por R$ 62,89 (-26%)\n⭐ Nota 4,96\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F299547784%2F40573150217&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.6,
+   "criado": 1797612620.9275963,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi7icsyzqpxda"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
