@@ -1,17 +1,6 @@
 {
  "itens": [
   {
-   "id": "amazon:6526122566",
-   "loja": "Amazon",
-   "texto": "🔥 Livros que os bebês conseguem ver\n💰 por R$ 35,99\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6526122566?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797773653.0,
-   "expira": true,
-   "foto": {
-    "tipo": "previa"
-   }
-  },
-  {
    "id": "amazon:6555398558",
    "loja": "Amazon",
    "texto": "🔥 Divertida Mente 2 Contos para Brincar\n💰 por R$ 33,08\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555398558?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
@@ -21,19 +10,7 @@
    "foto": {
     "tipo": "previa"
    }
-  },
-  {
-   "id": "shopee:22198009771",
-   "loja": "Shopee",
-   "texto": "🔥 Andador 1 a 3 anos Motoca Educativo Menina Tiffany Buzina Volante Peças…\n💰 de R$ 179,90 por R$ 79,90 (-56%)\n⭐ Nota 4,87 | ❤️ 985 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1007842724%2F22198009771&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 71.4,
-   "criado": 1797784269.8405223,
-   "expira": false,
-   "foto": {
-    "tipo": "url",
-    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1v77vutrx750e"
-   }
   }
  ],
- "ultima_loja": "Amazon"
+ "ultima_loja": "Shopee"
 }
