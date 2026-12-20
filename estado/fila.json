@@ -1,4 +1,74 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "magalu:bej0ahjd3c",
+   "loja": "Magalu",
+   "texto": "🔥 Clique no botão abaixo para receber o kit desta postagem com o SEU LINK pronto…\n💰 por R$ 132,81\n💳 ou em 1x de R$ 139,80\n🛍️ [👉 Ver oferta na Magalu](https://www.magazinevoce.com.br/magazinecasalbarateiro/p/bej0ahjd3c/)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797777018.0,
+   "expira": true,
+   "foto": {
+    "tipo": "telegram",
+    "chat": "@parceiromagaludivulgador",
+    "msg": 79886
+   }
+  },
+  {
+   "id": "amazon:6526122566",
+   "loja": "Amazon",
+   "texto": "🔥 Livros que os bebês conseguem ver\n💰 por R$ 35,99\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6526122566?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797773653.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6555398558",
+   "loja": "Amazon",
+   "texto": "🔥 Divertida Mente 2 Contos para Brincar\n💰 por R$ 33,08\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555398558?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797774730.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6556403083",
+   "loja": "Amazon",
+   "texto": "🔥 O livro dos heróis para crianças\n💰 por R$ 40,48\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6556403083?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797775372.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6555649909",
+   "loja": "Amazon",
+   "texto": "🔥 O Grande Livro de Biologia do Manual do Mundo\n💰 por R$ 54,44\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555649909?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797776550.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:58220329616",
+   "loja": "Shopee",
+   "texto": "🔥 Cadeira de Alimentação Bebê 6 em 1, Cadeira Infantil Multifuncional com Bandeja…\n💰 de R$ 438,00 por R$ 179,00 (-59%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1853211039%2F58220329616&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 73.5,
+   "criado": 1797782477.2355108,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lg-mu90cfr6uw3n9f"
+   }
+  }
+ ],
+ "ultima_loja": "Magalu"
 }
