@@ -34,16 +34,17 @@
    }
   },
   {
-   "id": "amazon:6555649909",
-   "loja": "Amazon",
-   "texto": "🔥 O Grande Livro de Biologia do Manual do Mundo\n💰 por R$ 54,44\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555649909?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797776550.0,
-   "expira": true,
+   "id": "shopee:58254277566",
+   "loja": "Shopee",
+   "texto": "🔥 Jardineira Tricot Colméia Unissex Bebê Romper Botões Madeira Macacão Alças Sem…\n💰 de R$ 79,90 por R$ 33,90 (-58%)\n⭐ Nota 4,98\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721461854%2F58254277566&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 72.5,
+   "criado": 1797783668.7682736,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820l8-mrg7t65fm4na8a"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
