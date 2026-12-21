@@ -1,17 +1,6 @@
 {
  "itens": [
   {
-   "id": "amazon:6561264053",
-   "loja": "Amazon",
-   "texto": "🔥 Coleção Cores Mágicas Bluey\n💰 por R$ 10,86\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561264053?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797875091.0,
-   "expira": true,
-   "foto": {
-    "tipo": "previa"
-   }
-  },
-  {
    "id": "amazon:6561260686",
    "loja": "Amazon",
    "texto": "🔥 Coleção Bluey Universo das Cores\n💰 por R$ 30,84\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561260686?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
@@ -23,16 +12,17 @@
    }
   },
   {
-   "id": "amazon:6555478403",
-   "loja": "Amazon",
-   "texto": "🔥 Coleção Universo das Cores Patrulha Canina\n💰 por R$ 30,71\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555478403?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797875562.0,
-   "expira": true,
+   "id": "shopee:19398265109",
+   "loja": "Shopee",
+   "texto": "🔥 Babá Eletrônica Comfort VM85 Connect LCD 5.0 Wi-Fi Motorola\n💰 de R$ 2.399,00 por R$ 699,00 (-71%)\n⭐ Nota 4,86 | ❤️ 86 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F624228750%2F19398265109&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1797886086.2419517,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/sg-11134201-7rdxa-mc6ynazh24hlb3"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
