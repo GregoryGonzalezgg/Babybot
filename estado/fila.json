@@ -45,16 +45,17 @@
    }
   },
   {
-   "id": "amazon:8537643262",
-   "loja": "Amazon",
-   "texto": "🔥 Escolinha Escreva e Apague II Coordenação Motora - Pré-Escrita\n💰 por R$ 12,80\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/8537643262?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797878009.0,
-   "expira": true,
+   "id": "shopee:2997508910",
+   "loja": "Shopee",
+   "texto": "🔥 Portão Para Cachorro Grade Para Criança 70 a 83,5 cm NÃO PRECISA FURAR PAREDE\n💰 de R$ 93,90 por R$ 69,49 (-26%)\n⭐ Nota 4,9\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341025077%2F2997508910&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.6,
+   "criado": 1797884287.3317258,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxbb0ldicq5y5a"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
