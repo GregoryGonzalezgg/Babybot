@@ -1,4 +1,72 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "amazon:6561264053",
+   "loja": "Amazon",
+   "texto": "🔥 Coleção Cores Mágicas Bluey\n💰 por R$ 10,86\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561264053?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797875091.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6561260686",
+   "loja": "Amazon",
+   "texto": "🔥 Coleção Bluey Universo das Cores\n💰 por R$ 30,84\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6561260686?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797875395.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:6555478403",
+   "loja": "Amazon",
+   "texto": "🔥 Coleção Universo das Cores Patrulha Canina\n💰 por R$ 30,71\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6555478403?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797875562.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:B07LH4PVWD",
+   "loja": "Amazon",
+   "texto": "🔥 Massageador de Gengiva com Case Buba\n💰 por R$ 11,97\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B07LH4PVWD?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797877026.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "amazon:8537643262",
+   "loja": "Amazon",
+   "texto": "🔥 Escolinha Escreva e Apague II Coordenação Motora - Pré-Escrita\n💰 por R$ 12,80\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/8537643262?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1797878009.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:8075787323",
+   "loja": "Shopee",
+   "texto": "🔥 Kit 5 Jogos Lençol Berço Americano + Fronha | Microfibra | Cores Variadas\n💰 de R$ 89,90 por R$ 54,00 (-40%)\n⭐ Nota 4,75\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F326033884%2F8075787323&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 55.0,
+   "criado": 1797883703.313211,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk16vk8gnmyo92"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
