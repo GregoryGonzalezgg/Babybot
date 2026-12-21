@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:42854131127",
+   "loja": "Shopee",
+   "texto": "🔥 Mobile bebe para carrinho de berço e ginásio pendurar brinquedos 0 a 6 meses…\n💰 de R$ 100,00 por R$ 35,90 (-64%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1388464789%2F42854131127&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1797887329.1658056,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwtsd4mly1agb8"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
