@@ -34,16 +34,17 @@
    }
   },
   {
-   "id": "amazon:B09CV8XHDV",
-   "loja": "Amazon",
-   "texto": "🔥 Óculos de Natação Classic Vollo (opções de dores)\n💰 por R$ 12,70\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B09CV8XHDV?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1797885009.0,
-   "expira": true,
+   "id": "shopee:20397736323",
+   "loja": "Shopee",
+   "texto": "🔥 Separador E Organizador De Cabides Para Bebe Infantil - Urso Azul Claro\n💰 de R$ 29,99 por R$ 21,90 (-27%)\n⭐ Nota 4,85\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1302913329%2F20397736323&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 54.2,
+   "criado": 1797885488.4926856,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz0s7fzkfwv985"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
