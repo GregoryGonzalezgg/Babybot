@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23796101441",
+   "loja": "Shopee",
+   "texto": "🔥 Dosador de Remédio Unissex Pimpolho Bebê\n💰 de R$ 49,99 por R$ 19,99 (-60%)\n⭐ Nota 4,86\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F428877045%2F23796101441&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 74.0,
+   "criado": 1797979307.5576768,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820m7-mvn7qieqxt6r7c"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
