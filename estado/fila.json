@@ -1,16 +1,17 @@
 {
  "itens": [
   {
-   "id": "amazon:6556172391",
-   "loja": "Amazon",
-   "texto": "🔥 Livro 365 Atividades Inglês\n💰 por R$ 10,22\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/6556172391?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1798057605.0,
-   "expira": true,
+   "id": "shopee:40123554969",
+   "loja": "Shopee",
+   "texto": "🔥 Aramado Pedagógico Grande Método Montessori Cores e Formas Brinquedo Dia das…\n💰 de R$ 38,90 por R$ 28,90 (-26%)\n⭐ Nota 5 | ❤️ 33 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F40123554969&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 53.4,
+   "criado": 1798058332.8993697,
+   "expira": false,
    "foto": {
-    "tipo": "previa"
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820ll-mszkh5ilyozpca"
    }
   }
  ],
- "ultima_loja": "Shopee"
+ "ultima_loja": "Amazon"
 }
