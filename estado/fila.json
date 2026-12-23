@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:22198714838",
+   "loja": "Shopee",
+   "texto": "🔥 Babá Eletrônica HelloBaby HB32, Monitor de Bebê Branco com Tela de 3.2\" e Áudio…\n💰 de R$ 404,99 por R$ 287,99 (-29%)\n⭐ Nota 5 | ❤️ 203 curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1163359442%2F22198714838&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 55.3,
+   "criado": 1798048076.3814223,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134275-7r98o-mbsi45opzyxzba"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
