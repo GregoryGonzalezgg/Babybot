@@ -1,4 +1,28 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "amazon:B08ZX3YLST",
+   "loja": "Amazon",
+   "texto": "🔥 Colônia Gaby Giovanna Baby 120ml\n💰 por R$ 19,14\nℹ️ Preço com condição (recorrência, parcelas ou quantidade): confira na página\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B08ZX3YLST?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 50.0,
+   "criado": 1798125235.0,
+   "expira": true,
+   "foto": {
+    "tipo": "previa"
+   }
+  },
+  {
+   "id": "shopee:22399698596",
+   "loja": "Shopee",
+   "texto": "🔥 Macacão com Touca para bebe saida de maternidade Menino Menina Neutro tecido…\n💰 de R$ 55,00 por R$ 34,10 (-38%)\n⭐ Nota 5\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F882385807%2F22399698596&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 60.8,
+   "criado": 1798133831.601307,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820lj-msbdjlc9296u54"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
