@@ -1,16 +1,4 @@
 {
- "itens": [
-  {
-   "id": "amazon:B07TTT9WN4",
-   "loja": "Amazon",
-   "texto": "🔥 Loção Hidratante com Óleos Vegetais, Hipoalergênico, Vegano, Sem Parabenos e…\n💰 por R$ 25,55\n🛍️ [👉 Ver oferta na Amazon](https://www.amazon.com.br/dp/B07TTT9WN4?&linkCode=ll2&tag=totuxababy-20&ref_=as_li_ss_tl)\n⚠️ Preço e estoque podem mudar a qualquer momento",
-   "nota": 50.0,
-   "criado": 1798482810.0,
-   "expira": true,
-   "foto": {
-    "tipo": "previa"
-   }
-  }
- ],
+ "itens": [],
  "ultima_loja": "Shopee"
 }
