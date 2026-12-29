@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:28938678067",
+   "loja": "Shopee",
+   "texto": "🔥 Macacão bebê Tricô Olie rosa\n💰 de R$ 99,90 por R$ 59,90 (-40%)\n⭐ Nota 4,93 | ❤️ 3,9 mil curtidas\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F432637056%2F28938678067&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 62.0,
+   "criado": 1798572965.32416,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134207-820li-mwtyfq3wsxdvf0"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
