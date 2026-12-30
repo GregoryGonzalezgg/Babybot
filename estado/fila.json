@@ -1,4 +1,17 @@
 {
- "itens": [],
- "ultima_loja": "Shopee"
+ "itens": [
+  {
+   "id": "shopee:23195379247",
+   "loja": "Shopee",
+   "texto": "🔥 Saída Maternidade Bebê RN Conjunto Pagão 3 Peças Tricô Linho Menino Menina…\n💰 de R$ 90,00 por R$ 39,60 (-56%)\n⭐ Nota 4,91\n🛍️ [👉 Ver oferta na Shopee](https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F563842339%2F23195379247&affiliate_id=18373760431&sub_id=totuxababy)\n⚠️ Preço e estoque podem mudar a qualquer momento",
+   "nota": 71.6,
+   "criado": 1798659992.6904285,
+   "expira": false,
+   "foto": {
+    "tipo": "url",
+    "url": "https://cf.shopee.com.br/file/br-11134201-820lm-muo8o3evskxu81"
+   }
+  }
+ ],
+ "ultima_loja": "Amazon"
 }
